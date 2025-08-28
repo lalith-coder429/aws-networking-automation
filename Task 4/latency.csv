@@ -1,0 +1,13 @@
+Scenario,Source,Target,Latency_ms
+Manual,VPC1,Google,2.23
+Manual,VPC2,Google,2.21
+Manual,VPC3,Google,2.59
+Semi-Automated,VPC1,Google,2.30
+Semi-Automated,VPC2,Google,2.20
+Semi-Automated,VPC3,Google,2.18
+Fully-Automated,VPC1→VPC2,10.0.1.189→10.1.1.108,4.41
+Fully-Automated,VPC1→VPC3,10.0.1.189→10.2.1.27,1.51
+Fully-Automated,VPC2→VPC1,10.1.1.108→10.0.1.189,1.32
+Fully-Automated,VPC2→VPC3,10.1.1.108→10.2.1.27,1.45
+Fully-Automated,VPC3→VPC1,10.2.1.27→10.0.1.189,1.09
+Fully-Automated,VPC3→VPC2,10.2.1.27→10.1.1.108,0.96

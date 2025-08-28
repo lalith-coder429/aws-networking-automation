@@ -1,0 +1,4 @@
+Scenario,DeploymentTimeSeconds
+Manual,1200
+Semi-Automated,600
+Fully-Automated,185
